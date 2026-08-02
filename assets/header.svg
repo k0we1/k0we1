@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 358" width="900" height="358" role="img" aria-label="k0we1 — wired://dossier.db">
+  <title>wired://dossier.db — Kalinin Vladislav — Full-Cycle Engineer</title>
+
+  <defs>
+    <style>
+      .m { font-family: 'Share Tech Mono','JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+      .dim  { fill: #5A9AAA; }
+      .base { fill: #88CCDD; }
+      .hi   { fill: #CCFFFF; }
+      .acc  { fill: #00E5FF; }
+    </style>
+
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#00E5FF" opacity="0.055"/>
+    </pattern>
+
+    <radialGradient id="vig" cx="50%" cy="45%" r="75%">
+      <stop offset="55%" stop-color="#00E5FF" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="glow" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="50%"  stop-color="#00E5FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ── canvas ─────────────────────────────────────────── -->
+  <rect width="900" height="358" fill="#000000"/>
+  <rect width="900" height="358" fill="url(#vig)"/>
+
+  <!-- window chrome -->
+  <rect x="1.5" y="1.5" width="897" height="355" fill="none" stroke="#00E5FF" stroke-opacity="0.32"/>
+  <line x1="1.5" y1="32" x2="898.5" y2="32" stroke="#00E5FF" stroke-opacity="0.32"/>
+  <rect x="1.5" y="1.5" width="897" height="30" fill="#00E5FF" fill-opacity="0.035"/>
+
+  <!-- corner brackets -->
+  <g stroke="#00E5FF" stroke-opacity="0.55" fill="none" stroke-width="1.4">
+    <path d="M10 44 L10 34 L20 34"/><path d="M890 44 L890 34 L880 34"/>
+    <path d="M10 314 L10 324 L20 324"/><path d="M890 314 L890 324 L880 324"/>
+  </g>
+
+  <!-- ── titlebar ───────────────────────────────────────── -->
+  <text class="m base" x="16" y="21" font-size="11.5" letter-spacing="1.1">wired://dossier.db</text>
+  <text class="m dim"  x="176" y="21" font-size="11.5" letter-spacing="1.1">── access granted</text>
+  <text class="m dim"  x="742" y="21" font-size="11.5" letter-spacing="1.1">PID:0001</text>
+  <text class="m base" x="826" y="21" font-size="11.5" letter-spacing="3">▬ □ ✕</text>
+
+  <!-- ── identity ───────────────────────────────────────── -->
+  <g filter="url(#glow)">
+    <g opacity="0.5">
+      <text class="m acc" x="40" y="118" font-size="62" font-weight="700" letter-spacing="9">K0WE1
+        <animateTransform attributeName="transform" type="translate"
+          values="0 0; 0 0; -5 0; 4 0; -2 0; 0 0; 0 0" keyTimes="0;0.60;0.635;0.665;0.695;0.73;1"
+          dur="5.4s" repeatCount="indefinite"/>
+      </text>
+    </g>
+    <g opacity="0.45">
+      <text class="m base" x="40" y="118" font-size="62" font-weight="700" letter-spacing="9">K0WE1
+        <animateTransform attributeName="transform" type="translate"
+          values="0 0; 0 0; 5 0; -4 0; 2 0; 0 0; 0 0" keyTimes="0;0.60;0.635;0.665;0.695;0.73;1"
+          dur="5.4s" repeatCount="indefinite"/>
+      </text>
+    </g>
+    <text class="m hi" x="40" y="118" font-size="62" font-weight="700" letter-spacing="9">K0WE1</text>
+  </g>
+
+  <text class="m base" x="44" y="150" font-size="12" letter-spacing="4.1">KALININ VLADISLAV ── FULL-CYCLE ENGINEER</text>
+  <text class="m dim"  x="44" y="171" font-size="11" letter-spacing="2.2">[STATUS] online ── remote ── irkutsk / ru ── x:385 y:200</text>
+
+  <!-- ── subject.stat ───────────────────────────────────── -->
+  <g class="m" font-size="11.5" letter-spacing="1.6">
+    <text class="dim"  x="640" y="72">UPTIME</text>   <text class="hi"   x="862" y="72"  text-anchor="end">5+ years</text>
+    <text class="dim"  x="640" y="93">DEPLOYS</text>  <text class="hi"   x="862" y="93"  text-anchor="end">1200+</text>
+    <text class="dim"  x="640" y="114">SLA</text>     <text class="acc"  x="862" y="114" text-anchor="end">99.9%</text>
+    <text class="dim"  x="640" y="135">SERVICES</text><text class="hi"   x="862" y="135" text-anchor="end">15+</text>
+    <text class="dim"  x="640" y="156">CLUSTERS</text><text class="hi"   x="862" y="156" text-anchor="end">4+</text>
+  </g>
+  <line x1="626" y1="56" x2="626" y2="166" stroke="#00E5FF" stroke-opacity="0.25"/>
+
+  <!-- ── divider + sweep ────────────────────────────────── -->
+  <line x1="40" y1="190" x2="860" y2="190" stroke="#00E5FF" stroke-opacity="0.18"/>
+  <rect x="0" y="189" width="150" height="2" fill="url(#sweep)" opacity="0.85">
+    <animate attributeName="x" values="-150;860;-150" keyTimes="0;0.5;1" dur="7s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- ── boot log ───────────────────────────────────────── -->
+  <g class="m" font-size="11.5" letter-spacing="1.15">
+    <g>
+      <text class="dim" x="40" y="212">[ WIRED ]</text>
+      <text class="base" x="128" y="212">secure channel opening .......</text>
+      <text class="acc" x="392" y="212">OK</text>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.04;0.06;0.90;0.95;1" dur="11s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <text class="dim" x="40" y="230">[ AUTH  ]</text>
+      <text class="base" x="128" y="230">clearance: layer_07 ..........</text>
+      <text class="acc" x="392" y="230">OK</text>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.10;0.12;0.90;0.95;1" dur="11s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <text class="dim" x="40" y="248">[ QUERY ]</text>
+      <text class="base" x="128" y="248">SELECT * FROM dossier ........</text>
+      <text class="acc" x="392" y="248">OK</text>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.16;0.18;0.90;0.95;1" dur="11s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <text class="dim" x="40" y="266">[ CRYPT ]</text>
+      <text class="base" x="128" y="266">decrypting payload ...........</text>
+      <text class="acc" x="392" y="266">OK</text>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.22;0.24;0.90;0.95;1" dur="11s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <text class="dim" x="40" y="284">[ RECV  ]</text>
+      <text class="base" x="128" y="284">dossier received ── 6 sections</text>
+      <text class="acc" x="392" y="284">OK</text>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.28;0.30;0.90;0.95;1" dur="11s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <text class="dim" x="40" y="302">[ SYS   ]</text>
+      <text class="base" x="128" y="302">COPLAND OS viewer loaded .....</text>
+      <text class="acc" x="392" y="302">OK</text>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.34;0.36;0.90;0.95;1" dur="11s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- prompt -->
+    <g>
+      <text class="acc" x="40" y="322">root@k0we1:~$</text>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.40;0.42;0.90;0.95;1" dur="11s" repeatCount="indefinite"/>
+    </g>
+  </g>
+  <rect x="150" y="311" width="9" height="14" fill="#00E5FF">
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.001;0.5;0.501;1" dur="1.05s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- ── nav map ────────────────────────────────────────── -->
+  <line x1="576" y1="200" x2="576" y2="308" stroke="#00E5FF" stroke-opacity="0.25"/>
+  <g class="m" font-size="11.5" letter-spacing="1.6">
+    <text class="acc" x="588" y="212">▸</text>
+    <text class="dim" x="606" y="212">01</text><text class="acc"  x="636" y="212">HOME</text>
+    <text class="dim" x="606" y="230">02</text><text class="base" x="636" y="230">ABOUT</text>
+    <text class="dim" x="606" y="248">03</text><text class="base" x="636" y="248">SKILLS</text>
+    <text class="dim" x="606" y="266">04</text><text class="base" x="636" y="266">EXPERIENCE</text>
+    <text class="dim" x="606" y="284">05</text><text class="base" x="636" y="284">PROJECTS</text>
+    <text class="dim" x="606" y="302">06</text><text class="base" x="636" y="302">CONTACT</text>
+  </g>
+  <g class="m dim" font-size="10.5" letter-spacing="1.4">
+    <text x="790" y="212">layer_07</text>
+    <text x="790" y="302">[EOF]</text>
+  </g>
+
+  <!-- ── statusbar ──────────────────────────────────────── -->
+  <line x1="1.5" y1="331" x2="898.5" y2="331" stroke="#00E5FF" stroke-opacity="0.32"/>
+  <rect x="1.5" y="331" width="897" height="25.5" fill="#00E5FF" fill-opacity="0.035"/>
+  <g class="m" font-size="10.5" letter-spacing="2">
+    <text class="acc" x="16" y="348">RESTRICTED</text>
+    <text class="dim" x="520" y="348">WIRED:CONNECTED</text>
+    <text class="dim" x="670" y="348">LAYER:01/06</text>
+    <text class="dim" x="776" y="348">PROTOCOL:LAIN</text>
+  </g>
+
+  <!-- ── crt overlay ────────────────────────────────────── -->
+  <rect width="900" height="358" fill="url(#scan)"/>
+</svg>

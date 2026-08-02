@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 296" width="900" height="296" role="img" aria-label="top — production workloads">
+  <title>top — production workloads</title>
+
+  <defs>
+    <style>
+      .m { font-family: 'Share Tech Mono','JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+      .dim  { fill: #5A9AAA; }
+      .base { fill: #88CCDD; }
+      .hi   { fill: #CCFFFF; }
+      .acc  { fill: #00E5FF; }
+    </style>
+    <pattern id="scan2" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#00E5FF" opacity="0.055"/>
+    </pattern>
+    <linearGradient id="sweep2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="50%"  stop-color="#00E5FF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="296" fill="#000000"/>
+  <rect x="1.5" y="1.5" width="897" height="293" fill="none" stroke="#00E5FF" stroke-opacity="0.32"/>
+  <line x1="1.5" y1="30" x2="898.5" y2="30" stroke="#00E5FF" stroke-opacity="0.32"/>
+  <rect x="1.5" y="1.5" width="897" height="28" fill="#00E5FF" fill-opacity="0.035"/>
+
+  <!-- titlebar -->
+  <text class="m base" x="16" y="20" font-size="11.5" letter-spacing="1.1">top ── production.workloads</text>
+  <text class="m dim"  x="742" y="20" font-size="11.5" letter-spacing="1.1">PID:0000</text>
+  <text class="m base" x="826" y="20" font-size="11.5" letter-spacing="3">▬ □ ✕</text>
+
+  <!-- command -->
+  <text class="m dim" x="24" y="52" font-size="11.5" letter-spacing="1.2">$ top -b -n1 --sort=uptime --classified</text>
+
+  <!-- column header -->
+  <g class="m dim" font-size="10.5" letter-spacing="1.8">
+    <text x="24" y="76">PID</text>
+    <text x="90" y="76">PROCESS</text>
+    <text x="392" y="76" text-anchor="end">MEM</text>
+    <text x="420" y="76">CPU</text>
+    <text x="672" y="76" text-anchor="end">UPTIME</text>
+    <text x="706" y="76">STATE</text>
+  </g>
+  <line x1="24" y1="84" x2="876" y2="84" stroke="#00E5FF" stroke-opacity="0.22"/>
+
+  <!-- rows -->
+  <g class="m" font-size="11.5" letter-spacing="1.15">
+    <g>
+      <text class="dim"  x="24"  y="104">3000</text>
+      <text class="hi"   x="90"  y="104">astroknight.shop</text>
+      <text class="base" x="392" y="104" text-anchor="end">128MB</text>
+      <rect x="420" y="96" width="120" height="7" fill="#00E5FF" fill-opacity="0.10"/>
+      <rect x="420" y="96" width="36"  height="7" fill="#00E5FF" fill-opacity="0.75"/>
+      <text class="dim"  x="556" y="104">1.2%</text>
+      <text class="base" x="672" y="104" text-anchor="end">365d</text>
+      <text class="acc"  x="706" y="104">ACTIVE</text>
+    </g>
+    <g>
+      <text class="dim"  x="24"  y="126">3001</text>
+      <text class="hi"   x="90"  y="126">ai-call-analytics</text>
+      <text class="base" x="392" y="126" text-anchor="end">192MB</text>
+      <rect x="420" y="118" width="120" height="7" fill="#00E5FF" fill-opacity="0.10"/>
+      <rect x="420" y="118" width="45"  height="7" fill="#00E5FF" fill-opacity="0.75"/>
+      <text class="dim"  x="556" y="126">1.5%</text>
+      <text class="base" x="672" y="126" text-anchor="end">275d</text>
+      <text class="dim"  x="706" y="126">CLASSIFIED</text>
+    </g>
+    <g>
+      <text class="dim"  x="24"  y="148">3002</text>
+      <text class="hi"   x="90"  y="148">to-request-system</text>
+      <text class="base" x="392" y="148" text-anchor="end">256MB</text>
+      <rect x="420" y="140" width="120" height="7" fill="#00E5FF" fill-opacity="0.10"/>
+      <rect x="420" y="140" width="54"  height="7" fill="#00E5FF" fill-opacity="0.75"/>
+      <text class="dim"  x="556" y="148">1.8%</text>
+      <text class="base" x="672" y="148" text-anchor="end">185d</text>
+      <text class="dim"  x="706" y="148">CLASSIFIED</text>
+    </g>
+    <g>
+      <text class="dim"  x="24"  y="170">3003</text>
+      <text class="hi"   x="90"  y="170">ai-tech-docs</text>
+      <text class="base" x="392" y="170" text-anchor="end">320MB</text>
+      <rect x="420" y="162" width="120" height="7" fill="#00E5FF" fill-opacity="0.10"/>
+      <rect x="420" y="162" width="63"  height="7" fill="#00E5FF" fill-opacity="0.75"/>
+      <text class="dim"  x="556" y="170">2.1%</text>
+      <text class="base" x="672" y="170" text-anchor="end">95d</text>
+      <text class="dim"  x="706" y="170">CLASSIFIED</text>
+    </g>
+    <g>
+      <text class="dim"  x="24"  y="192">3004</text>
+      <text class="hi"   x="90"  y="192">mradvisor.ru</text>
+      <text class="base" x="392" y="192" text-anchor="end">384MB</text>
+      <rect x="420" y="184" width="120" height="7" fill="#00E5FF" fill-opacity="0.10"/>
+      <rect x="420" y="184" width="72"  height="7" fill="#00E5FF" fill-opacity="0.75"/>
+      <text class="dim"  x="556" y="192">2.4%</text>
+      <text class="base" x="672" y="192" text-anchor="end">5d</text>
+      <text class="acc"  x="706" y="192">ACTIVE</text>
+    </g>
+    <g>
+      <text class="dim"  x="24"  y="214">3005</text>
+      <text class="hi"   x="90"  y="214">cloud-tmbk.ru</text>
+      <text class="base" x="392" y="214" text-anchor="end">448MB</text>
+      <rect x="420" y="206" width="120" height="7" fill="#00E5FF" fill-opacity="0.10"/>
+      <rect x="420" y="206" width="81"  height="7" fill="#00E5FF" fill-opacity="0.75"/>
+      <text class="dim"  x="556" y="214">2.7%</text>
+      <text class="base" x="672" y="214" text-anchor="end">85d</text>
+      <text class="acc"  x="706" y="214">ACTIVE</text>
+    </g>
+    <g>
+      <text class="dim"  x="24"  y="236">3006</text>
+      <text class="hi"   x="90"  y="236">cloud-stroymat</text>
+      <text class="base" x="392" y="236" text-anchor="end">512MB</text>
+      <rect x="420" y="228" width="120" height="7" fill="#00E5FF" fill-opacity="0.10"/>
+      <rect x="420" y="228" width="90"  height="7" fill="#00E5FF" fill-opacity="0.75"/>
+      <text class="dim"  x="556" y="236">3.0%</text>
+      <text class="base" x="672" y="236" text-anchor="end">175d</text>
+      <text class="dim"  x="706" y="236">CLASSIFIED</text>
+    </g>
+    <g>
+      <text class="dim"  x="24"  y="258">3007</text>
+      <text class="hi"   x="90"  y="258">k8s-production-infra</text>
+      <text class="base" x="392" y="258" text-anchor="end">576MB</text>
+      <rect x="420" y="250" width="120" height="7" fill="#00E5FF" fill-opacity="0.10"/>
+      <rect x="420" y="250" width="99"  height="7" fill="#00E5FF" fill-opacity="0.75"/>
+      <text class="dim"  x="556" y="258">3.3%</text>
+      <text class="base" x="672" y="258" text-anchor="end">265d</text>
+      <text class="dim"  x="706" y="258">CLASSIFIED</text>
+    </g>
+  </g>
+
+  <!-- sweep -->
+  <rect x="0" y="83" width="140" height="2" fill="url(#sweep2)" opacity="0.8">
+    <animate attributeName="x" values="-140;876;-140" keyTimes="0;0.5;1" dur="8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- footer -->
+  <line x1="24" y1="272" x2="876" y2="272" stroke="#00E5FF" stroke-opacity="0.22"/>
+  <g class="m" font-size="10.5" letter-spacing="1.5">
+    <text class="dim" x="24"  y="288">8 processes ── 4 active · 4 classified</text>
+    <text class="dim" x="420" y="288">SLA 99.9%</text>
+    <text class="dim" x="560" y="288">load: nominal</text>
+    <text class="acc" x="706" y="288">WIRED:OK</text>
+  </g>
+  <rect x="800" y="279" width="8" height="11" fill="#00E5FF">
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.001;0.5;0.501;1" dur="1.05s" repeatCount="indefinite"/>
+  </rect>
+
+  <rect width="900" height="296" fill="url(#scan2)"/>
+</svg>
